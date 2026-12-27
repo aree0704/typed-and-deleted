@@ -247,7 +247,7 @@ Asleep
 
 Haircut against asleep once more after the changes: haircut 1/1, for the fresher angle and the picture at the end.
 
-## Why the final one
+## Why the first choice was the haircut (replaced, see "Revision 2" at the end)
 
 It is a reason for the wait, not a story that happens near one: the longer the silence, the better it fits. The speaker
 wants to be kind and honest, and shows it by doing something rude. Everything a reader needs is in the words, the
@@ -268,3 +268,38 @@ Sorry for the late reply, I answered you in my head and then got annoyed that yo
 Sorry for the late reply, I said yes straight away, but to my plumber. He's bringing potato salad.
 Sorry for the late reply, last time I answered straight away, you called.
 Sorry for the late reply, I was saving it for your birthday. Happy belated birthday.
+
+## Revision 2: the readers' result
+
+The entrant's planning assistant put the shortlist before blind readers. Lower means are better.
+
+| Round | Readers | Lines | Result |
+|---|---|---|---|
+| 1 | six | the ten above and one stand-in, "I answered in the shower" | haircut 3.3, call 3.7, kayak 4.0; the shower ninth |
+| 2 | six new ones | the best six, tightened | call 2.8, kayak 3.2; haircut fourth, 3.7 |
+
+The margins are small. The call was in the first two both times; the author had it ninth of ten.
+
+Why the haircut lost: the readers found the call easier to half believe, which is the judge's fourth criterion, and it is
+the shortest of the lines. The rest is my guess: the haircut needs a friend who asked about one, it makes fun of them,
+and nobody really waits for hair. My own doubt about the call, "a little cold", weighed less than I expected.
+
+### The wording
+
+A. Sorry for the late reply. Last time I answered right away, you called.
+B. Sorry for the late reply. Last time I texted right back, you called.
+
+| Criterion | Better | Reason |
+|---|---|---|
+| 1 excuse for a late reply | B, by a hair | "texted" can only be a message; "answered" beside "called" can be a telephone for a moment |
+| 2 surprise | B | the joke is a text that led to a call, and only B has both words |
+| 3 one breath | level | the same number of words, B a little shorter |
+| 4 half believed | level | the same event |
+| 5 sent on | level | A is as easy to say; "right away" is a little stronger on speed than "right back" |
+
+Also tried: "Last time I answered, you called" (without the speed it is no reason for being late, and colder); "Last time I
+replied right away" (says "reply" twice); "texted back right away" (one word more, "back" and "away" get in each other's
+way); "you called me" (the last word gets weaker).
+
+Taken: B. The readers saw the joke with "answered", not this wording, so the change rests on my comparison alone.
+A is the version to go back to.

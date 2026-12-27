@@ -5,8 +5,8 @@ import sys
 from pathlib import Path
 
 LIMIT = 160
-# The wait has a reason, and the reason is the answer: the last two words give it away.
-LINE = "Sorry for the late reply, you asked if I liked your haircut, so I waited for it to grow back."
+# A quick text had a price last time. Nothing may stand after the last two words.
+LINE = "Sorry for the late reply. Last time I texted right back, you called."
 
 
 def problem(line):
@@ -17,6 +17,13 @@ def problem(line):
         return "the text must be one line without spaces around it"
     if len(line) > LIMIT:
         return f"the line has {len(line)} characters, the limit is {LIMIT}"
+    if not line.isprintable():
+        return "the line holds a control character"
+    if not line.endswith("."):
+        return "the line must end with a full stop"
+    lowered = line.lower()
+    if "@" in line or any(mark in lowered for mark in ("://", "www.", ".com")):
+        return "the line holds a link or a handle"
     return None
 
 

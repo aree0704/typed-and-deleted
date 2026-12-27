@@ -30,6 +30,9 @@ def main():
     assert text == text.strip(), "space at an end of the line"
     assert len(text.splitlines()) == 1 and "\n" not in text, "more than one line"
     assert 1 <= len(text) <= 160, f"length is {len(text)}"
+    assert text.isprintable(), "a control character in the line"
+    assert text.endswith("."), "no full stop at the end"
+    assert "@" not in text and "://" not in text, "a link or a handle in the line"
     print(f"ok: {len(text)} characters, {len(first)} bytes")
     print(text)
 
